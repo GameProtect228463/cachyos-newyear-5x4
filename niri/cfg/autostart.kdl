@@ -1,0 +1,7 @@
+// ────────────── Startup Applications ──────────────
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
+
+    spawn-at-startup "noctalia"
+
+
+spawn-sh-at-startup "mpvpaper -vs -o 'no-audio loop hwdec=auto panscan=1.0' HDMI-A-1 /home/gameprotect/Изображения/Wallpaper/anime-girl-chilling-christmas-eve-moewalls-com.mp4"

@@ -1,0 +1,62 @@
+
+window-rule {
+    geometry-corner-radius 20
+    clip-to-geometry true
+}
+
+// Default window background effect
+window-rule {
+    background-effect {
+        blur false
+        xray true
+    }
+}
+
+// Floating Noctalia settings window
+window-rule {
+    match app-id="dev.noctalia.Noctalia"
+    open-floating true
+    default-column-width { fixed 1080; }
+    default-window-height { fixed 920; }
+}
+
+// Steam
+window-rule {
+    match app-id="steam"
+    exclude title=r#"^[Ss]team$"#
+    open-floating true
+}
+
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    default-floating-position x=10 y=10 relative-to="bottom-right"
+    open-focused false
+}
+
+// MPV wallpaper
+layer-rule {
+    match namespace="^mpvpaper$"
+    place-within-backdrop true
+}
+
+// Kitty
+window-rule {
+    match app-id="kitty"
+    draw-border-with-background false
+}
+
+// Noctalia wallpaper
+layer-rule {
+    match namespace="^noctalia-wallpaper"
+    place-within-backdrop true
+}
+
+// Noctalia panels, notifications and OSD
+layer-rule {
+    match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+    opacity 0.65
+
+    background-effect {
+        xray false
+    }
+}
