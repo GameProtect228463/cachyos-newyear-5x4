@@ -2,7 +2,7 @@
 
 Зимняя новогодняя сборка оформления для **CachyOS** на базе Wayland-композитора **Niri**, адаптированная под классические квадратные мониторы **5:4 (1280×1024)** (без проблем масштабируется и под 16:9).
 
-![Desktop Preview](screenshots/desktop.png)
+![Desktop Preview](screenshots/desktop.jpg)
 
 ## ✨ Что входит в сборку
 
@@ -11,7 +11,7 @@
 * **Terminal:** [Kitty](https://sw.kovidgoyal.net/kitty/) — настроенные шрифты, прозрачность и цветовая палитра в тон рабочего стола.
 * **File Manager:** Nautilus (GTK3 / GTK4) — тёмная тема и единый стиль интерфейса.
 
-![SDDM Preview](screenshots/sddm.png)
+![SDDM Preview](screenshots/sddm.jpg)
 
 ## 📦 Зависимости
 
